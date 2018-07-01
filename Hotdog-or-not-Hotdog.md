@@ -10,4 +10,7 @@ The app does nothing except to it can only recognize camera capture if it is onl
 The video for this app is in : 
 https://www.youtube.com/watch?v=YZNfuj0NmE8
 
+Not hotdog (shooting the camera at an object - keyboard)
+![Keyboard](https://github.com/ivantay2003/HotdogRecognize/blob/master/image1.png)
+
 
