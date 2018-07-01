@@ -1,10 +1,10 @@
 Welcome to Hotdog or not Hotdog wiki
 
-if you guys have heard of this comedy from "Silicon Valley: Season 4 Episode 4: Not Hotdog (HBO)" This video i wrote a fun app to follow the [comedy](https://www.youtube.com/watch?v=ACmydtFDTGs). 
+if you guys have heard of this comedy from "Silicon Valley: Season 4 Episode 4: Not Hotdog (HBO)" This video i wrote a fun iOS app to follow the [comedy](https://www.youtube.com/watch?v=ACmydtFDTGs). 
 
 
 
-The app does nothing except to it can only recognize camera capture if it is only a hotdog or it is other things (other than a hotdog). It is just for laughter and fun!
+The iOS app does nothing except to it can only recognize camera capture if it is only a hotdog or it is other things (other than a hotdog). It is just for laughter and fun!
 
 
 The video for this app is in : 
