@@ -14,3 +14,7 @@ Not hotdog (shooting the camera at an object - keyboard)
 ![Keyboard](https://github.com/ivantay2003/HotdogRecognize/blob/master/image1.png)
 
 
+Hotdog (camera capture of hotdog )
+![Hotdog](https://github.com/ivantay2003/HotdogRecognize/blob/master/image2.png)
+
+
