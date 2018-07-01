@@ -1,6 +1,6 @@
 Welcome to Hotdog or not Hotdog wiki
 
-if you guys have heard of this comedy from "Silicon Valley: Season 4 Episode 4: Not Hotdog (HBO)" This video i wrote a fun iOS app to follow the [comedy](https://www.youtube.com/watch?v=ACmydtFDTGs). 
+if you guys have heard of this comedy from "Silicon Valley: Season 4 Episode 4: Not Hotdog (HBO)" In this video I wrote a fun iOS app to follow the [comedy](https://www.youtube.com/watch?v=ACmydtFDTGs). 
 
 
 
